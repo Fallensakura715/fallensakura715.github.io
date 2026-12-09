@@ -18,13 +18,11 @@ image:
 
 你有没有想过，别人拿到你数据包的时候，是怎么看你用了什么协议，访问了什么网站的？
 
-
-
 ## HTTP
 
-## VPN 隧道协议
-大约十年之前，我们口中常说的"VPN"，指的就是这些 VPN 隧道协议。
-现在 GFW 对 VPN 政策是白名单制度，名单之外的 VPN 协议一律丢包。
+## VPN 协议
+大约十年前，我们口中常说的"VPN"，指的就是这些 VPN 隧道协议。
+现在 GFW 对 VPN 政策是白名单制度，名单之外的 VPN 包一律丢包或者阻断。
 ### OpenVPN
 ### WireGuard
 
@@ -48,7 +46,7 @@ image:
 
 ---
 
-除此之外，还有基于 Chromium 内核魔改的NaïveProxy，soduku，Snell，Juicity，Mieru 等等。
+除此之外，还有基于 Chromium 内核魔改的NaïveProxy，Sodoku，Snell，Juicity，Mieru 等等。
 
 ## 相关链接
 
